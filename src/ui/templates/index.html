@@ -1,0 +1,134 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="hero">
+  <div>
+    <h1>Smart parking, zero friction</h1>
+    <p>Allocate and release spots instantly. VIP-aware, vehicle-smart, and efficient.</p>
+  </div>
+  <div class="kpis">
+    <div class="kpi">
+      <span class="kpi-label">Total</span>
+      <span class="kpi-value">{{ status.total_slots }}</span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-label">Occupied</span>
+      <span class="kpi-value bad">{{ status.occupied_slots }}</span>
+    </div>
+    <div class="kpi">
+      <span class="kpi-label">Available</span>
+      <span class="kpi-value good">{{ status.available_slots }}</span>
+    </div>
+  </div>
+  <svg class="hero-ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="80"></circle></svg>
+  <svg class="hero-ring ring2" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="60"></circle></svg>
+</section>
+
+<section class="grid two">
+  <div class="card glass">
+    <h2>Request a parking slot</h2>
+    <form method="post" action="{{ url_for('park') }}" class="form">
+      <label>Vehicle ID
+        <input type="text" name="vehicle_id" placeholder="e.g., KA01AB1234" required />
+      </label>
+      <div class="row">
+        <label>Vehicle Type
+          <select name="vehicle_type" required>
+            {% for t in vehicle_types %}
+            <option value="{{ t }}">{{ t|capitalize }}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <label>Customer Type
+          <select name="customer_type" required>
+            {% for c in customer_types %}
+            <option value="{{ c }}">{{ c|upper }}</option>
+            {% endfor %}
+          </select>
+        </label>
+      </div>
+      <button type="submit">Allocate slot</button>
+    </form>
+  </div>
+
+  <div class="card glass">
+    <h2>Release a slot</h2>
+    <form method="post" action="{{ url_for('release') }}" class="form">
+      <label>Slot ID
+        <input type="text" name="slot_id" placeholder="e.g., level_1_small_slot_1" required />
+      </label>
+      <button type="submit" class="secondary">Release</button>
+    </form>
+    <p class="muted">Tip: Click “Release” on a row below to auto-fill.</p>
+  </div>
+</section>
+
+<section class="grid two">
+  <div class="card glass">
+    <div class="section-head">
+      <h2>Occupied slots <span class="badge">{{ occupied|length }}</span></h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Slot</th>
+            <th>Level</th>
+            <th>Type</th>
+            <th>Vehicle</th>
+            <th>Since</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for s in occupied %}
+          <tr>
+            <td><code>{{ s.slot_id }}</code></td>
+            <td><span class="chip">{{ s.level }}</span></td>
+            <td><span class="chip type {{ s.slot_type }}">{{ s.slot_type }}</span></td>
+            <td>{{ s.vehicle_id }}</td>
+            <td>{{ s.entry_time }}</td>
+            <td>
+              <form method="post" action="{{ url_for('release') }}">
+                <input type="hidden" name="slot_id" value="{{ s.slot_id }}" />
+                <button class="mini danger" type="submit">Release</button>
+              </form>
+            </td>
+          </tr>
+          {% else %}
+          <tr><td colspan="6" class="muted">No occupied slots</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card glass">
+    <div class="section-head">
+      <h2>Available slots <span class="badge good">{{ available|length }}</span></h2>
+      <input id="slot-filter" class="filter" type="search" placeholder="Filter by level/type/id…" />
+    </div>
+    <div class="table-wrap">
+      <table id="available-table">
+        <thead>
+          <tr>
+            <th>Slot</th>
+            <th>Level</th>
+            <th>Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for s in available %}
+          <tr>
+            <td><code>{{ s.slot_id }}</code></td>
+            <td><span class="chip">{{ s.level }}</span></td>
+            <td><span class="chip type {{ s.slot_type }}">{{ s.slot_type }}</span></td>
+          </tr>
+          {% else %}
+          <tr><td colspan="3" class="muted">No available slots</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+{% endblock %}

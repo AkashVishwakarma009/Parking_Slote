@@ -1,0 +1,64 @@
+2025-11-12 12:08:51,326 - src.service.parking_service - INFO - Parking Service started on localhost:9999
+2025-11-12 12:08:51,328 - src.service.parking_service - INFO - Service is listening for parking requests...
+2025-11-12 12:10:30,933 - src.service.parking_service - INFO - Handling connection from ('127.0.0.1', 23200)
+2025-11-12 12:10:30,934 - src.service.parking_service - INFO - Received request: {'vehicle_id': 'V8192', 'vehicle_type': 'small', 'customer_type': 'regular', 'entry_time': '2025-11-12T12:10:30.925797', 'request_id': 'REQ42533'}
+2025-11-12 12:10:30,934 - src.service.parking_lot - INFO - Processing request REQ42533 for vehicle V8192
+2025-11-12 12:10:30,936 - src.service.slot_manager - INFO - Allocated slot level_1_small_slot_1 to vehicle V8192
+2025-11-12 12:10:30,938 - src.service.parking_lot - INFO - Successfully allocated slot level_1_small_slot_1
+2025-11-12 12:10:30,939 - src.service.parking_service - INFO - Sent response: {'request_id': 'REQ42533', 'success': True, 'slot_number': 'level_1_small_slot_1', 'level': 'level_1', 'message': 'Parking slot allocated successfully'}
+2025-11-12 12:10:32,943 - src.service.parking_service - INFO - Handling connection from ('127.0.0.1', 23201)
+2025-11-12 12:10:32,943 - src.service.parking_service - INFO - Received request: {'vehicle_id': 'V1852', 'vehicle_type': 'medium', 'customer_type': 'vip', 'entry_time': '2025-11-12T12:10:32.941388', 'request_id': 'REQ41712'}
+2025-11-12 12:10:32,943 - src.service.parking_lot - INFO - Processing request REQ41712 for vehicle V1852
+2025-11-12 12:10:32,943 - src.service.slot_manager - INFO - Allocated slot level_1_medium_slot_1 to vehicle V1852
+2025-11-12 12:10:32,943 - src.service.parking_lot - INFO - Successfully allocated slot level_1_medium_slot_1
+2025-11-12 12:10:32,944 - src.service.parking_service - INFO - Sent response: {'request_id': 'REQ41712', 'success': True, 'slot_number': 'level_1_medium_slot_1', 'level': 'level_1', 'message': 'Parking slot allocated successfully'}
+2025-11-12 12:10:34,946 - src.service.parking_service - INFO - Handling connection from ('127.0.0.1', 23202)
+2025-11-12 12:10:34,946 - src.service.parking_service - INFO - Received request: {'vehicle_id': 'V4677', 'vehicle_type': 'large', 'customer_type': 'vip', 'entry_time': '2025-11-12T12:10:34.944891', 'request_id': 'REQ90550'}
+2025-11-12 12:10:34,948 - src.service.parking_lot - INFO - Processing request REQ90550 for vehicle V4677
+2025-11-12 12:10:34,948 - src.service.slot_manager - INFO - Allocated slot level_1_large_slot_1 to vehicle V4677
+2025-11-12 12:10:34,948 - src.service.parking_lot - INFO - Successfully allocated slot level_1_large_slot_1
+2025-11-12 12:10:34,949 - src.service.parking_service - INFO - Sent response: {'request_id': 'REQ90550', 'success': True, 'slot_number': 'level_1_large_slot_1', 'level': 'level_1', 'message': 'Parking slot allocated successfully'}
+2025-11-12 12:10:36,952 - src.service.parking_service - INFO - Handling connection from ('127.0.0.1', 23203)
+2025-11-12 12:10:36,952 - src.service.parking_service - INFO - Received request: {'vehicle_id': 'V6834', 'vehicle_type': 'large', 'customer_type': 'vip', 'entry_time': '2025-11-12T12:10:36.950396', 'request_id': 'REQ36669'}
+2025-11-12 12:10:36,953 - src.service.parking_lot - INFO - Processing request REQ36669 for vehicle V6834
+2025-11-12 12:10:36,953 - src.service.slot_manager - INFO - Allocated slot level_1_large_slot_2 to vehicle V6834
+2025-11-12 12:10:36,953 - src.service.parking_lot - INFO - Successfully allocated slot level_1_large_slot_2
+2025-11-12 12:10:36,953 - src.service.parking_service - INFO - Sent response: {'request_id': 'REQ36669', 'success': True, 'slot_number': 'level_1_large_slot_2', 'level': 'level_1', 'message': 'Parking slot allocated successfully'}
+2025-11-12 12:10:38,956 - src.service.parking_service - INFO - Handling connection from ('127.0.0.1', 23204)
+2025-11-12 12:10:38,957 - src.service.parking_service - INFO - Received request: {'vehicle_id': 'V3282', 'vehicle_type': 'medium', 'customer_type': 'regular', 'entry_time': '2025-11-12T12:10:38.955161', 'request_id': 'REQ36586'}
+2025-11-12 12:10:38,957 - src.service.parking_lot - INFO - Processing request REQ36586 for vehicle V3282
+2025-11-12 12:10:38,957 - src.service.slot_manager - INFO - Allocated slot level_1_medium_slot_2 to vehicle V3282
+2025-11-12 12:10:38,957 - src.service.parking_lot - INFO - Successfully allocated slot level_1_medium_slot_2
+2025-11-12 12:10:38,958 - src.service.parking_service - INFO - Sent response: {'request_id': 'REQ36586', 'success': True, 'slot_number': 'level_1_medium_slot_2', 'level': 'level_1', 'message': 'Parking slot allocated successfully'}
+2025-11-12 13:09:42,016 - src.service.parking_service - INFO - Parking Service started on localhost:9999
+2025-11-12 13:09:42,028 - src.service.parking_service - INFO - Service is listening for parking requests...
+2025-11-12 13:09:58,860 - src.service.parking_service - INFO - Handling connection from ('127.0.0.1', 65431)
+2025-11-12 13:09:58,861 - src.service.parking_service - INFO - Received request: {'vehicle_id': 'V9553', 'vehicle_type': 'medium', 'customer_type': 'regular', 'entry_time': '2025-11-12T13:09:58.840566', 'request_id': 'REQ40594'}
+2025-11-12 13:09:58,861 - src.service.parking_lot - INFO - Processing request REQ40594 for vehicle V9553
+2025-11-12 13:09:58,861 - src.service.slot_manager - INFO - Allocated slot level_1_medium_slot_1 to vehicle V9553
+2025-11-12 13:09:58,863 - src.service.parking_lot - INFO - Successfully allocated slot level_1_medium_slot_1
+2025-11-12 13:09:58,863 - src.service.parking_service - INFO - Sent response: {'request_id': 'REQ40594', 'success': True, 'slot_number': 'level_1_medium_slot_1', 'level': 'level_1', 'message': 'Parking slot allocated successfully'}
+2025-11-12 13:10:00,869 - src.service.parking_service - INFO - Handling connection from ('127.0.0.1', 65434)
+2025-11-12 13:10:00,869 - src.service.parking_service - INFO - Received request: {'vehicle_id': 'V7670', 'vehicle_type': 'small', 'customer_type': 'regular', 'entry_time': '2025-11-12T13:10:00.866914', 'request_id': 'REQ11666'}
+2025-11-12 13:10:00,869 - src.service.parking_lot - INFO - Processing request REQ11666 for vehicle V7670
+2025-11-12 13:10:00,869 - src.service.slot_manager - INFO - Allocated slot level_1_small_slot_1 to vehicle V7670
+2025-11-12 13:10:00,872 - src.service.parking_lot - INFO - Successfully allocated slot level_1_small_slot_1
+2025-11-12 13:10:00,873 - src.service.parking_service - INFO - Sent response: {'request_id': 'REQ11666', 'success': True, 'slot_number': 'level_1_small_slot_1', 'level': 'level_1', 'message': 'Parking slot allocated successfully'}
+2025-11-12 13:10:02,879 - src.service.parking_service - INFO - Handling connection from ('127.0.0.1', 65435)
+2025-11-12 13:10:02,879 - src.service.parking_service - INFO - Received request: {'vehicle_id': 'V9198', 'vehicle_type': 'medium', 'customer_type': 'regular', 'entry_time': '2025-11-12T13:10:02.874275', 'request_id': 'REQ89918'}
+2025-11-12 13:10:02,883 - src.service.parking_lot - INFO - Processing request REQ89918 for vehicle V9198
+2025-11-12 13:10:02,883 - src.service.slot_manager - INFO - Allocated slot level_1_medium_slot_2 to vehicle V9198
+2025-11-12 13:10:02,884 - src.service.parking_lot - INFO - Successfully allocated slot level_1_medium_slot_2
+2025-11-12 13:10:02,889 - src.service.parking_service - INFO - Sent response: {'request_id': 'REQ89918', 'success': True, 'slot_number': 'level_1_medium_slot_2', 'level': 'level_1', 'message': 'Parking slot allocated successfully'}
+2025-11-12 13:10:04,893 - src.service.parking_service - INFO - Handling connection from ('127.0.0.1', 65436)
+2025-11-12 13:10:04,896 - src.service.parking_service - INFO - Received request: {'vehicle_id': 'V4897', 'vehicle_type': 'medium', 'customer_type': 'regular', 'entry_time': '2025-11-12T13:10:04.891079', 'request_id': 'REQ75729'}
+2025-11-12 13:10:04,898 - src.service.parking_lot - INFO - Processing request REQ75729 for vehicle V4897
+2025-11-12 13:10:04,898 - src.service.slot_manager - INFO - Allocated slot level_1_medium_slot_3 to vehicle V4897
+2025-11-12 13:10:04,901 - src.service.parking_lot - INFO - Successfully allocated slot level_1_medium_slot_3
+2025-11-12 13:10:04,905 - src.service.parking_service - INFO - Sent response: {'request_id': 'REQ75729', 'success': True, 'slot_number': 'level_1_medium_slot_3', 'level': 'level_1', 'message': 'Parking slot allocated successfully'}
+2025-11-12 13:10:06,929 - src.service.parking_service - INFO - Handling connection from ('127.0.0.1', 65438)
+2025-11-12 13:10:06,931 - src.service.parking_service - INFO - Received request: {'vehicle_id': 'V2052', 'vehicle_type': 'small', 'customer_type': 'vip', 'entry_time': '2025-11-12T13:10:06.909228', 'request_id': 'REQ38891'}
+2025-11-12 13:10:06,937 - src.service.parking_lot - INFO - Processing request REQ38891 for vehicle V2052
+2025-11-12 13:10:06,940 - src.service.slot_manager - INFO - Allocated slot level_1_small_slot_2 to vehicle V2052
+2025-11-12 13:10:06,940 - src.service.parking_lot - INFO - Successfully allocated slot level_1_small_slot_2
+2025-11-12 13:10:06,943 - src.service.parking_service - INFO - Sent response: {'request_id': 'REQ38891', 'success': True, 'slot_number': 'level_1_small_slot_2', 'level': 'level_1', 'message': 'Parking slot allocated successfully'}
